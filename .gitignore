@@ -1,0 +1,37 @@
+# --- Frontend (Node/React) ---
+node_modules/
+dist/
+build/
+.npm/
+.eslintcache
+
+# --- Backend (Python/FastAPI) ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Environment Variables ---
+# NEVER push your .env file to GitHub as it contains secrets/passwords!
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Databases ---
+# Ignore SQLite databases so you don't push local test data
+*.sqlite
+*.sqlite3
+*.db
+
+# --- OS/IDE Files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
