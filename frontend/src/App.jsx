@@ -34,7 +34,7 @@ function getStreak(h) {
 
 const PRI = { high: 'High', med: 'Medium', low: 'Low' };
 
-const API_BASE = "http://localhost:8000/api";
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000/api";
 
 function App() {
   const [habits, setHabits] = useState([]);
